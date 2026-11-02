@@ -109,7 +109,7 @@ Date generated: ${new Date().toISOString().split('T')[0]}
         </a>
 
         <a
-          href="https://github.com/orgs/Axiom-Zeta-Innovations-LLC/discussions"
+          href="https://github.com/orgs/axiomzeta/discussions"
           target="_blank"
           rel="noopener noreferrer"
           className="p-4 bg-graphite-card hover:bg-graphite-surface rounded-xl border border-graphite-border hover:border-violet-accent/50 transition-all flex items-start gap-3 group"

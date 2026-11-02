@@ -18,7 +18,7 @@ export const ORGANIZATION_INFO = {
   role: 'Research Director & Founder',
   email: 'anthony.castro@axiomzetainnovations.com',
   website: 'https://axiomzetainnovations.com',
-  githubOrg: 'https://github.com/Axiom-Zeta-Innovations-LLC',
+  githubOrg: 'https://github.com/axiomzeta',
   established: '2024',
 };
 
@@ -177,7 +177,7 @@ export const INITIAL_ROADMAP: ResearchMilestone[] = [
     description: 'Formalized structural and material parameter envelopes for gradient silk fibroin elastomeric composite.',
     status: 'Validated',
     targetDate: 'Q2 2024',
-    githubIssueUrl: 'https://github.com/Axiom-Zeta-Innovations-LLC/harmonium-setsilk-sim/issues/1',
+    githubIssueUrl: 'https://github.com/axiomzeta/harmonium-setsilk-sim/issues/1',
     validationNotes: 'Analytical constitutive model verified for 3-zone gradient elasticity.'
   },
   {
@@ -188,7 +188,7 @@ export const INITIAL_ROADMAP: ResearchMilestone[] = [
     description: 'Mathematical formulation of CNT/PEDOT conductive percolation pathways under cyclic mechanical strain.',
     status: 'Validated',
     targetDate: 'Q4 2024',
-    githubIssueUrl: 'https://github.com/Axiom-Zeta-Innovations-LLC/harmonium-setsilk-sim/issues/3',
+    githubIssueUrl: 'https://github.com/axiomzeta/harmonium-setsilk-sim/issues/3',
     validationNotes: 'Effective medium approximation closed-form equations documented.'
   },
   {
@@ -199,7 +199,7 @@ export const INITIAL_ROADMAP: ResearchMilestone[] = [
     description: 'Coupled multiphysics modeling of 10 cm × 10 cm sensing surface under multi-point normal and shear stresses.',
     status: 'In progress',
     targetDate: 'Q1 2025',
-    githubIssueUrl: 'https://github.com/Axiom-Zeta-Innovations-LLC/harmonium-setsilk-sim/issues/7'
+    githubIssueUrl: 'https://github.com/axiomzeta/harmonium-setsilk-sim/issues/7'
   },
   {
     id: 'm4',
@@ -254,7 +254,7 @@ export const INITIAL_ROADMAP: ResearchMilestone[] = [
     description: 'Strict energy and momentum balance constraints applied to RF argon discharge coupled with magnetic nozzle.',
     status: 'Validated',
     targetDate: 'Q3 2024',
-    githubIssueUrl: 'https://github.com/Axiom-Zeta-Innovations-LLC/ust-mmurm-open-core/issues/2',
+    githubIssueUrl: 'https://github.com/axiomzeta/ust-mmurm-open-core/issues/2',
     validationNotes: 'Energy conservation verified across all control boundaries; no anomalous momentum sources identified.'
   },
   {
@@ -265,7 +265,7 @@ export const INITIAL_ROADMAP: ResearchMilestone[] = [
     description: 'Mathematical derivation of electromagnetic wave coupling modes in high-Q resonant chambers with moving plasma boundary.',
     status: 'Validated',
     targetDate: 'Q4 2024',
-    githubIssueUrl: 'https://github.com/Axiom-Zeta-Innovations-LLC/ust-mmurm-open-core/issues/4'
+    githubIssueUrl: 'https://github.com/axiomzeta/ust-mmurm-open-core/issues/4'
   },
   {
     id: 'm11',
@@ -275,7 +275,7 @@ export const INITIAL_ROADMAP: ResearchMilestone[] = [
     description: 'Python / NumPy open numerical simulation verifying Poynting flux, particle acceleration, and thermal dissipation.',
     status: 'In progress',
     targetDate: 'Q1 2025',
-    githubIssueUrl: 'https://github.com/Axiom-Zeta-Innovations-LLC/ust-mmurm-open-core'
+    githubIssueUrl: 'https://github.com/axiomzeta/ust-mmurm-open-core'
   },
   {
     id: 'm12',
@@ -311,7 +311,7 @@ export const INITIAL_PUBLICATIONS: PublicationItem[] = [
     status: 'Approved Open Release',
     license: 'CC BY-NC-SA 4.0',
     doi: 'Pending registration (Open Pre-print)',
-    githubUrl: 'https://github.com/Axiom-Zeta-Innovations-LLC/harmonium-setsilk-sim',
+    githubUrl: 'https://github.com/axiomzeta/harmonium-setsilk-sim',
     isApprovedForRelease: true
   },
   {
@@ -326,7 +326,7 @@ export const INITIAL_PUBLICATIONS: PublicationItem[] = [
     category: 'Propulsion',
     status: 'Approved Open Release',
     license: 'CC BY-NC 4.0',
-    githubUrl: 'https://github.com/Axiom-Zeta-Innovations-LLC/ust-mmurm-open-core',
+    githubUrl: 'https://github.com/axiomzeta/ust-mmurm-open-core',
     isApprovedForRelease: true
   },
   {
@@ -341,7 +341,7 @@ export const INITIAL_PUBLICATIONS: PublicationItem[] = [
     category: 'Simulation',
     status: 'Approved Open Release',
     license: 'MIT Open Model',
-    githubUrl: 'https://github.com/Axiom-Zeta-Innovations-LLC/ust-mmurm-open-core',
+    githubUrl: 'https://github.com/axiomzeta/ust-mmurm-open-core',
     isApprovedForRelease: true
   },
   {
@@ -370,7 +370,7 @@ export const INITIAL_PUBLICATIONS: PublicationItem[] = [
     category: 'Engineering',
     status: 'Open Technical Note',
     license: 'CC BY-NC-SA 4.0',
-    githubUrl: 'https://github.com/Axiom-Zeta-Innovations-LLC/harmonium-setsilk-sim',
+    githubUrl: 'https://github.com/axiomzeta/harmonium-setsilk-sim',
     isApprovedForRelease: true
   }
 ];
