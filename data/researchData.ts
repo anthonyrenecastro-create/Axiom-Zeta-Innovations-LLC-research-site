@@ -5,6 +5,9 @@
 */
 
 import { ResearchProgramData, ResearchMilestone, PublicationItem } from '../types';
+import harmoniumImage from '../src/assets/images/harmonium_material_patch_1793610103692.jpg';
+import synaptigelImage from '../src/assets/images/synaptigel_biomaterial_1793610105399.jpg';
+import ustImage from '../src/assets/images/ust_plasma_propulsion_1793610105090.jpg';
 
 export const ORGANIZATION_INFO = {
   name: 'Axiom Zeta Innovations LLC',
@@ -31,7 +34,7 @@ export const RESEARCH_PROGRAMS: Record<string, ResearchProgramData> = {
     statusSummary: 'Proposed Research / Computational Modeling',
     disclosurePolicy: 'Open Reference Architecture (SetSilk Bio-C) with publicly licensed simulation models.',
     isOpenAccess: true,
-    image: '/src/assets/images/harmonium_material_patch_1793610103692.jpg',
+    image: harmoniumImage,
     referenceArchitecture: 'SetSilk Bio-C',
     targetSpec: '10 cm × 10 cm robotic sensing patch containing 16–64 effective sensing regions.',
     description: `Harmonium represents a proposed family of multifunctional engineered materials designed to bridge the gap between passive structural composites and active biological skins. Built upon the SetSilk Bio-C reference architecture, Harmonium investigates the synergy of silk-derived proteinaceous gradient matrices, conductive polymer percolation networks, and ionotronic sensing domains capable of hysteretic state retention.`,
@@ -70,7 +73,7 @@ export const RESEARCH_PROGRAMS: Record<string, ResearchProgramData> = {
     statusSummary: 'Preliminary Research Profile / Technical Intake',
     disclosurePolicy: 'Open Conceptual Profile. Detailed whitepaper currently under intake and peer verification.',
     isOpenAccess: true,
-    image: '/src/assets/images/synaptigel_biomaterial_1793610105399.jpg',
+    image: synaptigelImage,
     referenceArchitecture: 'SynaptiGel Biopolymer Matrix (Pre-Release)',
     targetSpec: 'Synthetic hydrogel test cell for ion-mobility and electromechanical transduction characterization.',
     description: `SynaptiGel is a preliminary bio-inspired materials research initiative focused on synthetic hydrogel structures that exhibit bio-mimetic ion transport and adaptive compliance. The program is maintained as a strictly documented preliminary research profile while authoritative technical documentation undergoes intake. Axiom Zeta does not make unverified pharmacological, medical, or clinical efficacy claims.`,
@@ -106,7 +109,7 @@ export const RESEARCH_PROGRAMS: Record<string, ResearchProgramData> = {
     statusSummary: 'Phase 1 Open Foundation / Controlled Tiered Research',
     disclosurePolicy: 'Phase 1 Open Research Foundation is publicly released. Phases 2–4 represent proprietary engineering.',
     isOpenAccess: false,
-    image: '/src/assets/images/ust_plasma_propulsion_1793610105090.jpg',
+    image: ustImage,
     referenceArchitecture: 'UST-MMURM RF Resonance Test Unit',
     targetSpec: 'Argon inductively coupled RF plasma source with variable magnetic nozzle geometry.',
     description: `UST–MMURM is an experimental electric propulsion research framework exploring the physics of RF-driven argon plasma discharges within resonant electromagnetic cavities. The program investigates whether resonant cavity tuning and magnetic nozzle geometry can improve energy coupling and directed exhaust momentum, evaluated strictly against rigorous conservation-law accounting. Axiom Zeta unequivocally rejects claims of reactionless thrust, net-energy production, or unverified vacuum-energy extraction.`,
