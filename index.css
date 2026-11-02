@@ -1,0 +1,58 @@
+/* Global styles for Axiom Zeta Open Research Platform */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  background-color: #080D18;
+  color: #F3F7FF;
+  overflow-x: hidden;
+}
+
+/* Scientific Grid Overlays */
+.bg-grid-pattern {
+  background-image: 
+    linear-gradient(to right, rgba(220, 232, 243, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(220, 232, 243, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.bg-radial-glow {
+  background: radial-gradient(circle at 50% 20%, rgba(0, 217, 255, 0.08) 0%, rgba(135, 91, 255, 0.04) 40%, transparent 75%);
+}
+
+.bg-dot-pattern {
+  background-image: radial-gradient(rgba(220, 232, 243, 0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080D18;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E2C42;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #273854;
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

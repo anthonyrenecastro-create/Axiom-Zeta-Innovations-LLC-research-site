@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AXIOM ZETA INNOVATIONS | OPEN RESEARCH</title>
+    <meta name="description" content="Open Knowledge. Collaborative Science. Measurable Progress. Independent research in intelligent materials, bio-inspired systems, and resonant plasma propulsion." />
+    
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:title" content="AXIOM ZETA INNOVATIONS | OPEN RESEARCH" />
+    <meta property="og:description" content="Open Knowledge. Collaborative Science. Measurable Progress. Advancing materials science, bio-inspired systems, and next-generation propulsion." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://axiomzetainnovations.com" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AXIOM ZETA INNOVATIONS | OPEN RESEARCH" />
+    <meta name="twitter:description" content="Open Knowledge. Collaborative Science. Measurable Progress." />
+
+    <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Inter"', 'sans-serif'],
+              display: ['"Space Grotesk"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            },
+            colors: {
+              midnight: '#080D18',
+              graphite: {
+                DEFAULT: '#121B2B',
+                card: '#0F1726',
+                surface: '#152136',
+                border: '#1E2C42',
+                highlight: '#273854',
+              },
+              cyan: {
+                electric: '#00D9FF',
+                glow: 'rgba(0, 217, 255, 0.15)',
+              },
+              violet: {
+                accent: '#875BFF',
+                glow: 'rgba(135, 91, 255, 0.15)',
+              },
+              silver: {
+                metallic: '#DCE8F3',
+                muted: '#8B9BB4',
+              },
+              soft: {
+                white: '#F3F7FF',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/index.css">
+  </head>
+  <body class="bg-[#080D18] text-[#F3F7FF] font-sans antialiased selection:bg-[#00D9FF] selection:text-[#080D18]">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
